@@ -45,7 +45,6 @@ Vietnamese and English. My code comments are a chaotic mix of both.
 
 <p>
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=qnth0110&show_icons=true&theme=tokyonight&hide_border=true" alt="qnth0110 GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=qnth0110&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
 ## say hi
